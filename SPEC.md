@@ -1,5 +1,13 @@
 # Baton — 面向个人与 Agent 的串行任务编排系统 (SPEC.md)
 
+> **Current implementation note (English):** This repository implements the
+> specification below with one deliberate adjustment: only OpenCode is supported
+> as the external agent in this build. Its invocation is hardcoded to
+> `opencode run --auto --model opencode-go/deepseek-v4.1-flash#max <prompt>`
+> (provider `opencode-go`, model DeepSeek V4.1 Flash, reasoning effort `max`,
+> 30-minute timeout). Agent configuration is not user-customizable, and other
+> adapters are deferred to a later iteration.
+
 > **项目命名建议**：**Baton（接力棒）**
 > *寓意：不开分支、不搞并行混战，像接力赛一样，人写好任务交棒给 Agent，Agent 串行做完再交回结果。*
 > *备选名称：RelayDeck、SerialOps、Conduit*
